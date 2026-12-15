@@ -20,3 +20,4 @@
 - [13：结构归并的反例与随机指纹](13-merging.md)
 - [14：两遍读取已可编码精确计数](14-fingerprint-hardness.md)
 - [15：随机点精确求值可纠错回指定点](15-random-correction.md)
+- [16：固定域精确求值的判定后果](16-fixed-field.md)
