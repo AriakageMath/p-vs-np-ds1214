@@ -11,3 +11,4 @@
 - [05：强连通分量给出精确覆盖数](05-exact-cover.md)
 - [06：线性码的精确覆盖数](06-linear-codes.md)
 - [07：VP/VNP 最新预印本与布尔迁移断点](07-vp-vnp.md)
+- [08：SAT 与奇偶计数之间的过滤下界](08-parity-bridge.md)
