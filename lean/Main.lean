@@ -68,10 +68,10 @@ theorem no_exact_projection {κ : Type}
     (cs : List (Lit (Sum (Fin 3) κ) × Lit (Sum (Fin 3) κ))) :
     ¬ (∀ a, Projected cs a ↔ orThree a) := by
   intro h
-  have h0 : Projected cs (single 0) := (h _).2 (by decide)
-  have h1 : Projected cs (single 1) := (h _).2 (by decide)
-  have h2 : Projected cs (single 2) := (h _).2 (by decide)
-  have hbad : ¬ orThree (med (single 0) (single 1) (single 2)) := by decide
+  have h0 : Projected cs (single 0) := (h _).2 (by unfold orThree; decide)
+  have h1 : Projected cs (single 1) := (h _).2 (by unfold orThree; decide)
+  have h2 : Projected cs (single 2) := (h _).2 (by unfold orThree; decide)
+  have hbad : ¬ orThree (med (single 0) (single 1) (single 2)) := by unfold orThree; decide
   exact hbad ((h _).1 (projected_med h0 h1 h2))
 
 #print axioms no_exact_projection

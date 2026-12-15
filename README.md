@@ -12,3 +12,4 @@
 - [06：线性码的精确覆盖数](06-linear-codes.md)
 - [07：VP/VNP 最新预印本与布尔迁移断点](07-vp-vnp.md)
 - [08：SAT 与奇偶计数之间的过滤下界](08-parity-bridge.md)
+- [Lean：已验证的 2-CNF 投影不可能性](lean/README.md)
