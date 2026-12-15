@@ -13,3 +13,4 @@
 - [07：VP/VNP 最新预印本与布尔迁移断点](07-vp-vnp.md)
 - [08：SAT 与奇偶计数之间的过滤下界](08-parity-bridge.md)
 - [Lean：已验证的 2-CNF 投影不可能性](lean/README.md)
+- [09：有序分支程序的算术化与固定割反例](09-arithmetic-bridge.md)
