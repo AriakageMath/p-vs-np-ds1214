@@ -18,3 +18,4 @@
 - [11：自适应读序的参数化算术化](11-adaptive.md)
 - [12：剩余函数合并及其复杂度障碍](12-residuals.md)
 - [13：结构归并的反例与随机指纹](13-merging.md)
+- [14：两遍读取已可编码精确计数](14-fingerprint-hardness.md)

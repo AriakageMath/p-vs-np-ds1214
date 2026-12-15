@@ -9,3 +9,5 @@
 另运行 `lean lean/BooleanBridge.lean` 和 `lean lean/Frontier.lean`。后者核验活跃集合更新的来源、缓存命中及正确读取时的整段轨迹一致性。它没有形式化完整编译器、共享电路计数或任意域的复杂度界。
 
 `lean lean/Residual.lean` 核验限制变量后不产生新的本质变量，以及已固定变量不再本质。合并图的存在性与 coNP 完全性仍由第 12 节文字证明。
+
+`lean lean/CloneBits.lean` 核验一致性检查谓词；两遍程序、解的双射和复杂度归约由第 14 节正文证明。
