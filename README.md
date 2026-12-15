@@ -10,3 +10,4 @@
 - [04：精确 2-CNF 并集覆盖的指数下界](04-parity-cover.md)
 - [05：强连通分量给出精确覆盖数](05-exact-cover.md)
 - [06：线性码的精确覆盖数](06-linear-codes.md)
+- [07：VP/VNP 最新预印本与布尔迁移断点](07-vp-vnp.md)
