@@ -5,3 +5,5 @@
     lean lean/Main.lean
 
 已实际执行成功，退出码 0；顶层定理 PNP.no_exact_projection 的 #print axioms 输出仅为 [propext]，没有 sorryAx。定理量化任意辅助变量类型，排除把三文字析取精确表示为一个 2-CNF 的存在投影。该形式化不包含 SCC 指数覆盖下界、奇偶查询下界或 P vs NP。
+
+另运行 `lean lean/BooleanBridge.lean` 和 `lean lean/Frontier.lean`。后者核验活跃集合更新的来源、缓存命中及正确读取时的整段轨迹一致性。它没有形式化完整编译器、共享电路计数或任意域的复杂度界。
