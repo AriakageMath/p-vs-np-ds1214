@@ -15,3 +15,4 @@
 - [Lean：已验证的 2-CNF 投影不可能性](lean/README.md)
 - [09：有序分支程序的算术化与固定割反例](09-arithmetic-bridge.md)
 - [10：重复读取与活跃变量宽度](10-frontier.md)
+- [11：自适应读序的参数化算术化](11-adaptive.md)
